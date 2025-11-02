@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn[standard]
+openai
+PyPDF2
+sentence-transformers
+chromadb
+faiss-cpu
+python-dotenv
